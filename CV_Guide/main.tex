@@ -1,0 +1,69 @@
+% =====================================================================
+% main.tex: the design of the CV (layout, fonts, colours, commands).
+% You normally never edit this file. Your CV text lives in content.tex.
+% Compiler: pdfLaTeX (the Overleaf default).
+% =====================================================================
+\documentclass[10pt,a4paper]{article}
+
+% Fonts and encoding: real text, so ATS software can read every word
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+% Page size and margins
+\usepackage[a4paper,top=12mm,bottom=12mm,left=15mm,right=15mm]{geometry}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+% Colours: change the six-character code to change the accent colour
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{muted}{HTML}{4A5560}
+
+% Section headings: bold, coloured, with a thin line underneath
+\usepackage{titlesec}
+\titleformat{\section}
+  {\fontsize{10.5}{13}\selectfont\bfseries\color{accent}}
+  {}{0pt}{\rule[-2.5pt]{0pt}{0pt}}
+  [{\color{accent}\hrule height 0.4pt}]
+\titlespacing*{\section}{0pt}{7pt plus 3pt minus 1pt}{3pt}
+
+% Bullet lists
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.05em,labelsep=0.4em,topsep=0.5pt,
+  partopsep=0pt,parsep=0pt,itemsep=0.5pt}
+
+% Clickable links, coloured like the headings
+\usepackage[bookmarks=false,pdfpagemode=UseNone]{hyperref}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+
+% Keep every entry line on the same page as its first bullet
+\makeatletter
+\@beginparpenalty=10000
+\makeatother
+
+% The CV commands used in content.tex
+\newcommand{\link}{\href}
+\newlength{\entrygap}
+\setlength{\entrygap}{3pt plus 1.5pt minus 0.5pt}
+\newcommand{\entry}[3]{\par\vspace{\entrygap}%
+  \textbf{#1} \textbar\ #2\hfill #3\par\nobreak}
+\newcommand{\projectline}[2]{\par\vspace{\entrygap}%
+  \textbf{#1}\hfill #2\par\nobreak}
+\newcommand{\stack}[1]{\textnormal{\textbar\ \textcolor{muted}{\textit{#1}}}}
+\newcommand{\missing}[1]{\textcolor{red}{\textbf{[MISSING: #1]}}}
+
+\begin{document}
+\fontsize{9.5}{11.5}\selectfont
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\input{content}
+\end{document}

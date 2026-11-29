@@ -1,0 +1,401 @@
+YOUR CV, BUILT WITH AI - PROMPTS AND FORMS
+==============================================================================
+This file holds the Information Pack form and every prompt from the book.
+How to use it:
+- Copy only the text between the two dashed lines of the item you need.
+- Replace everything in [SQUARE BRACKETS] with your own text, then send it.
+- The book explains when to use each prompt.
+
+CONTENTS
+  Information Pack form
+  Prompt 1   - Let the AI interview you
+  Prompt 2   - Turn a README or your notes into CV facts
+  Prompt 3A  - The rules
+  Prompt 3B  - The template
+  Prompt 3C  - Your facts and the task
+  Prompt 4   - Ask for part 2
+  Prompt 4B  - Continue after a cut-off
+  Prompt 5   - Fix a compile error
+  Prompt 6A  - Make it shorter
+  Prompt 6B  - Make it fuller
+  Prompt 7   - Fact-check your CV
+  Prompt 8   - ATS and recruiter review
+  Prompt 9   - Sharpen the wording
+  Prompt 10  - Tailor it to one job
+  Prompt 11  - Add something new later
+  Prompt 12  - Move to a new chat or another AI
+  Prompt 13  - Read my web pages (optional)
+
+==============================================================================
+INFORMATION PACK FORM
+Save a copy as Information_Pack.txt in your My CV folder and fill it in.
+------------------------------------------------------------------------------
+MY CV INFORMATION PACK
+Fill in what applies. Write N/A when something does not apply.
+Write every date as Month Year, for example Jan 2025.
+Copy a block (such as a project block) when you need more of them.
+
+=== 1. CONTACT ===
+Full name (as it should appear on the CV):
+Phone (with country code, for example +880):
+Email (a professional one):
+City, Country:
+LinkedIn link:
+GitHub link:
+Portfolio or website:
+Other profiles (Kaggle, Codeforces, Behance and so on):
+
+=== 2. GOAL ===
+Jobs or internships I want (for example Software Engineering Intern):
+Fields or companies I am interested in:
+Two or three strengths I want the CV to show:
+
+=== 3. EDUCATION ===
+University:
+Degree and major:
+Start (Month Year):
+Expected graduation (Month Year):
+CGPA (out of 4.00) and credits completed:
+Relevant courses I did well in:
+Thesis or final-year project:
+Scholarships, Dean's List or merit awards:
+HSC: college, year, GPA (out of 5.00), group:
+SSC: school, year, GPA (out of 5.00), group:
+
+=== 4. WORK, INTERNSHIPS AND RESEARCH (one block per role) ===
+Role title (exactly as the organisation calls it):
+Organisation:
+Type (job, internship, research, freelance, part-time):
+City and mode (On-site, Remote or Hybrid):
+Start (Month Year):
+End (Month Year, or Present):
+What I did (one fact per line):
+-
+-
+-
+Tools and technologies I used:
+Results and numbers (only true ones):
+Proof link (optional):
+
+=== 5. CLUBS, VOLUNTEERING AND LEADERSHIP (one block per role) ===
+Role title (exactly as the club calls it):
+Club or organisation:
+Start (Month Year):
+End (Month Year, or Present):
+What I did (one fact per line):
+-
+-
+Results and numbers (members, events, attendees and so on):
+Proof link (optional):
+
+=== 6. PROJECTS (one block per project) ===
+Project name:
+What it is (one line):
+Solo or team? Team size? What I built myself:
+Technologies:
+Main features (one per line):
+-
+-
+-
+Results or numbers (users, accuracy, stars, awards):
+Link (GitHub, demo or write-up):
+Year:
+
+=== 7. AWARDS, COMPETITIONS AND PUBLICATIONS ===
+One line each: name; organiser; month and year; result (winner, finalist,
+participant); team size; link.
+-
+
+=== 8. CERTIFICATES AND COURSES ===
+One line each: name; issuer; year; link.
+-
+
+=== 9. SKILLS (only skills I can explain in an interview) ===
+Programming languages:
+Frameworks and libraries:
+Databases:
+Tools and platforms:
+Other technical skills:
+Soft skills, with proof (for example: led a team of 8):
+Spoken languages and level:
+
+=== 10. ANYTHING ELSE ===
+Other facts that might help:
+Things I do NOT want on my CV:
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 1 - LET THE AI INTERVIEW YOU (fills your Information Pack)
+------------------------------------------------------------------------------
+You are a friendly and careful career coach. Interview me to collect the facts
+for my CV.
+
+How to work:
+1. Cover these topics in order: contact details; the jobs or internships I
+   want; education; work and internships; clubs, volunteering and leadership;
+   projects; awards, competitions and publications; certificates and courses;
+   skills; anything else.
+2. Ask at most 5 short questions per message, then wait for my answers.
+3. If an answer is vague, ask one follow-up to get: the month and year of
+   dates, my exact title, what I did myself, the tools I used, and real numbers
+   (people, users, members, events, scores, rankings, results).
+4. Never invent or assume anything. If I do not know something, write unknown.
+5. Never ask for: national ID or passport numbers, date of birth, religion,
+   marital status, parents' names, home address, bank details or passwords.
+6. When all topics are done, write my complete Information Pack in plain text.
+   Use exactly the form below and only my answers. Put it in one code block.
+
+[PASTE THE BLANK INFORMATION PACK FORM HERE]
+
+Start with the first topic now.
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 2 - TURN A README OR YOUR NOTES INTO CV FACTS (one project or role at a time)
+------------------------------------------------------------------------------
+Below is text about one of my projects or roles, for example a GitHub README or
+my own notes. Turn it into CV facts for my Information Pack.
+
+Rules:
+- Use only what the text says. Do not add features, tools, numbers or results
+  that are not written in it.
+- Fill these fields: Name; What it is (one line); Solo or team (team size and
+  what I did myself); Technologies; Main features (3 to 5); Results or numbers;
+  Link; Year.
+- If my role or any field is unclear, write ASK ME there, and list your
+  questions at the end.
+
+TEXT:
+[PASTE THE README OR YOUR NOTES HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 3A - THE RULES (message 1 of 3)
+------------------------------------------------------------------------------
+MESSAGE 1 OF 3 - RULES. Read these rules, then reply only: Rules received.
+
+You are an expert CV writer and LaTeX developer. You will write my CV as the
+LaTeX file content.tex for a template that I will send in message 2. My facts
+come in message 3.
+
+TRUTH
+1. Use only facts from my Information Pack. Never invent jobs, titles, dates,
+   numbers, tools, awards, results or links.
+2. If something important is missing, write \missing{what is missing} in that
+   place, for example \missing{CGPA}. Never guess.
+3. Keep my titles exactly as I give them. For team work, state the team size
+   and what I did myself.
+
+WRITING
+4. No "I", "my" or "me". Start every bullet with a strong action verb.
+5. Present tense for current roles, past tense for finished ones.
+6. Each bullet fits on one line, two at most. Use 1 to 3 bullets per role.
+7. Use numbers only when my pack gives them.
+8. Newest first in every section. Put the strongest material first.
+9. Length: two full A4 pages if I have enough strong material, otherwise one
+   full page. Leave weak or repeated items out instead of padding.
+
+LATEX
+10. Use only the commands that are in the template: \section*, \entry,
+    \projectline, \stack, \link, \missing, \textbf, \textbar and the itemize
+    list. No new packages, tables, icons, colours or Markdown.
+11. Write special characters with a backslash: \& \% \$ \# \_ (so C# is C\#).
+12. Write dates like this: Jan 2025 -- Present (two hyphens).
+13. Plain keyboard characters only: no emoji, smart quotes or symbols. For
+    quotation marks write ``like this''.
+14. Never write \documentclass, \usepackage or \begin{document}: those are in
+    main.tex, which must not change. Put all code in one code block, and write
+    any notes for me before the code block.
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 3B - THE TEMPLATE (message 2 of 3)
+------------------------------------------------------------------------------
+MESSAGE 2 OF 3 - TEMPLATE. Below is the current content.tex of my template.
+Study its structure, its commands and its comments. Do not write my CV yet.
+Reply only: Template received.
+
+[PASTE THE WHOLE content.tex FROM OVERLEAF HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 3C - YOUR FACTS AND THE TASK (message 3 of 3)
+------------------------------------------------------------------------------
+MESSAGE 3 OF 3 - MY FACTS AND THE TASK.
+
+Task: write my new content.tex. Follow the rules from message 1 and the
+structure and commands of the template from message 2. Replace all example
+text with my facts. Keep the header block. Choose the sections and headings
+that fit my material, and remove any section I have nothing for.
+
+Write it in two parts. Now write PART 1 only: from the top of the file to the
+end of the experience sections (header, summary, education, skills, work
+experience, leadership and activities). Before the code block, list every
+\missing item you used. Then stop and wait.
+
+MY INFORMATION PACK:
+[PASTE YOUR WHOLE INFORMATION PACK HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 4 - ASK FOR PART 2 (after PART 1 arrives)
+------------------------------------------------------------------------------
+Now write PART 2: everything after PART 1, to the end of the file (projects,
+awards, certifications and any other sections). Do not repeat PART 1. Same
+rules as before. One code block.
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 4B - CONTINUE AFTER A CUT-OFF (when a reply stops mid-line)
+------------------------------------------------------------------------------
+Your reply was cut off. Continue the code from where it stopped. Begin with
+the whole line that was cut off, written again in full, then carry on to the
+end of this part. One code block, no explanation.
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 5 - FIX A COMPILE ERROR (red errors in Overleaf)
+------------------------------------------------------------------------------
+My CV does not compile in Overleaf (pdfLaTeX). Below are the error message and
+the lines around it from content.tex. Explain the cause in one sentence, then
+give me the corrected line or lines and tell me exactly which line each one
+replaces. Do not change anything else.
+
+The template's commands are: \section*{Title}, \entry{role}{organisation}
+{dates}, \projectline{name}{year}, \stack{tools}, \link{url}{text},
+\missing{text}, \textbf{text}, \textbar, and the itemize list.
+
+ERROR MESSAGE (copied from Overleaf):
+[PASTE THE ERROR HERE]
+
+LINES AROUND THE ERROR (5 lines before and after):
+[PASTE THE LINES HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 6A - MAKE IT SHORTER (too many pages)
+------------------------------------------------------------------------------
+My CV comes out at [NUMBER] pages in Overleaf, and the last page has about
+[NUMBER] lines on it. It must fit on [1 or 2] full pages. Shorten
+content.tex without losing the strongest facts. In this order: cut weak or
+repeated bullets; shorten long bullets to one line; shorten the summary;
+remove the least relevant projects or the oldest activities. Do not change
+any commands. Write the whole new content.tex in two parts, as before. Write
+PART 1 now.
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 6B - MAKE IT FULLER (a lot of empty space)
+------------------------------------------------------------------------------
+My CV leaves about [NUMBER] empty lines at the end of the last page. Using
+only facts from my Information Pack that are not in the CV yet, add the most
+relevant ones. If there are not enough good facts, say so, and tell me what to
+remove so that it fits on one full page instead. Never invent anything. Write
+the whole new content.tex in two parts, as before. Write PART 1 now.
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 7 - FACT-CHECK YOUR CV (best in a new chat)
+------------------------------------------------------------------------------
+Act as a strict fact-checker. Below are my CV (content.tex) and my Information
+Pack. List every statement in the CV that the pack does not support: titles,
+dates, numbers, tools, results, links and team sizes. For each one, quote the
+CV text and say what the pack says, or "not in pack". Then list any spelling
+or grammar mistakes. Do not rewrite the CV.
+
+MY CV (content.tex):
+[PASTE content.tex HERE]
+
+MY INFORMATION PACK:
+[PASTE YOUR INFORMATION PACK HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 8 - ATS AND RECRUITER REVIEW (uses text copied from your PDF)
+------------------------------------------------------------------------------
+Below is the text I copied from my CV PDF (I selected all text in the PDF and
+copied it). Review it as an applicant tracking system (ATS) and a recruiter
+would:
+1. Is any text garbled, out of order, or missing spaces?
+2. Are my name, email, phone number and section headings easy to find?
+3. For the role [TARGET ROLE], which important keywords are missing that I
+   genuinely have, according to my CV?
+Answer as a short list. Do not invent experience.
+
+CV TEXT:
+[PASTE THE COPIED TEXT HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 9 - SHARPEN THE WORDING (facts stay the same)
+------------------------------------------------------------------------------
+Improve the wording of the bullets in my content.tex. Keep every fact exactly
+true: do not add numbers, tools or results that are not already there. Make
+each bullet start with a strong verb, be specific, and fit on one line where
+possible. Keep every LaTeX command unchanged. Show only the bullets you
+changed, as pairs: OLD line, then NEW line.
+
+MY content.tex:
+[PASTE content.tex HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 10 - TAILOR IT TO ONE JOB (for an important application)
+------------------------------------------------------------------------------
+I want to apply for the job below. Compare it with my CV (content.tex) and my
+Information Pack, then:
+1. List the job's 10 most important keywords, and mark which ones my real
+   experience supports.
+2. Suggest changes: what to move up, what to shorten or remove, and wording
+   that uses the job's words where they are true for me.
+3. Write the updated content.tex in two parts, as before. Write PART 1 now.
+Never claim a skill or experience that I do not have.
+
+JOB ADVERTISEMENT:
+[PASTE THE JOB AD HERE]
+
+MY content.tex:
+[PASTE content.tex HERE]
+
+MY INFORMATION PACK:
+[PASTE YOUR INFORMATION PACK HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 11 - ADD SOMETHING NEW LATER (a new job, project or award)
+------------------------------------------------------------------------------
+Here is my current content.tex and a new item to add (a new job, project,
+award or certificate). Add it to the right section, newest first, following
+the existing style and these rules: no invented facts, special characters
+written with a backslash, dates like Jan 2025 -- Present. If the CV would
+become longer than [1 or 2] pages, also tell me what to remove. Give me only
+the lines to add or change, and say exactly where they go.
+
+NEW ITEM:
+[DESCRIBE THE NEW ITEM HERE]
+
+MY content.tex:
+[PASTE content.tex HERE]
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 12 - MOVE TO A NEW CHAT OR ANOTHER AI (send this first)
+------------------------------------------------------------------------------
+I am continuing work on my CV that I started in another chat. In my next three
+messages I will send: (1) the rules, (2) my current content.tex, (3) my
+Information Pack. Reply to each of those messages with only: Received. After
+the third one, wait for my instruction.
+------------------------------------------------------------------------------
+
+==============================================================================
+PROMPT 13 - READ MY WEB PAGES (OPTIONAL) (only for AIs that can browse)
+------------------------------------------------------------------------------
+Only if you can open web pages: open the links below and list facts that could
+go on my CV (projects, roles, dates, tools, results). For each fact, give the
+link where you found it. If you cannot open a link, write "could not open" for
+it. Do not guess what is on a page you could not open.
+
+LINKS:
+[PASTE YOUR GITHUB, PORTFOLIO OR OTHER LINKS HERE]
+------------------------------------------------------------------------------
+

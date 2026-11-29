@@ -1,0 +1,81 @@
+% =====================================================================
+% content.tex: everything that appears on your CV.
+% Replace the example text with your own facts, or let the AI do it.
+% Write special characters with a backslash: \& \% \$ \# \_
+% Dates look like: Jan 2025 -- Present   (two hyphens make the dash)
+% A percent sign starts a comment: LaTeX ignores the rest of that line.
+% =====================================================================
+
+% ---- Header: name, headline, contact details (keep this block) ----
+{\centering
+  {\fontsize{22}{26}\selectfont\bfseries Your Full Name\par}
+  \vspace{1pt}
+  {\fontsize{10.5}{13}\selectfont\color{accent} Computer Science \& Engineering Student
+    \textbar\ Software Engineering and Data\par}
+  \vspace{2pt}
+  Dhaka, Bangladesh \textbar\ +880 1XXX XXXXXX
+    \textbar\ \link{mailto:your.name@example.com}{your.name@example.com}\par
+  \link{https://www.linkedin.com/in/your-id/}{linkedin.com/in/your-id}
+    \textbar\ \link{https://github.com/your-id}{github.com/your-id}\par
+}
+
+% ---- Summary: 2 or 3 lines, no "I" or "my" ----
+\section*{Professional Summary}
+Computer Science and Engineering student at Example University with internship experience in
+web development and a strong interest in data. Builds full-stack and Python projects and
+helps run technical events for a university club.
+
+% ---- Education: \entry{degree}{school, city}{dates}, then one plain line ----
+\section*{Education}
+\entry{B.Sc. in Computer Science and Engineering}{Example University, Dhaka}
+  {Jan 2023 -- Present}
+CGPA: \missing{CGPA out of 4.00} \textbar\ Relevant coursework: Data Structures, Algorithms,
+Database Systems, Operating Systems.
+\entry{Higher Secondary Certificate (Science)}{Example College, Dhaka}{2020 -- 2022}
+
+% ---- Skills: one line per group; end every line except the last with \\ ----
+\section*{Technical Skills}
+\textbf{Programming:} Python, Java, C, C++, SQL, JavaScript\\
+\textbf{Web \& Backend:} HTML, CSS, React, Node.js, Express, REST APIs\\
+\textbf{Data \& Tools:} Pandas, NumPy, MySQL, Git, GitHub, Linux, Docker\\
+\textbf{Languages:} Bengali (native), English (fluent)
+
+% ---- Experience, newest first: \entry{role}{organisation, place (mode)}{dates} ----
+% ---- followed by 1 to 3 bullets inside itemize ----
+\section*{Experience}
+\entry{Software Engineering Intern}{\link{https://www.example.com}{Example Company},
+  Dhaka (On-site)}{Jun 2025 -- Aug 2025}
+\begin{itemize}
+  \item Built a React dashboard that shows daily sales figures for the operations team.
+  \item Wrote unit tests for the payments API and fixed reported bugs before release.
+\end{itemize}
+
+% ---- Leadership and activities: same commands as Experience ----
+\section*{Leadership \& Activities}
+\entry{Executive, Research \& Development}{Example University Computer Club}
+  {Jan 2024 -- Present}
+\begin{itemize}
+  \item Organised coding workshops for first-year students and mentored new members.
+\end{itemize}
+
+% ---- Projects: \projectline{link and \stack{tools}}{year}, then 1 or 2 plain lines ----
+\section*{Projects}
+\projectline{\link{https://github.com/your-id/project-one}{Project One}
+  \stack{Python, Flask, SQLite}}{2025}
+Web app that lets students book study rooms, with login, a booking calendar and email
+reminders. Built alone.
+\projectline{\link{https://github.com/your-id/project-two}{Project Two}
+  \stack{Python, Pandas, Matplotlib}}{2024}
+Analysis of public weather data with charts and a short written report.
+
+% ---- Awards: one bullet each, with the label in bold ----
+\section*{Awards \& Competitions}
+\begin{itemize}
+  \item \textbf{Finalist, Example Hackathon 2025:} flood-alert prototype, team of four.
+\end{itemize}
+
+% ---- Certifications: one line per group; \\ at the end of every line but the last ----
+\section*{Certifications}
+\textbf{Cloud \& AI:} Example Cloud Fundamentals (Example Issuer); Introduction to Machine
+Learning (Example Issuer)\\
+\textbf{Programming:} Python for Everybody (Example Issuer)
